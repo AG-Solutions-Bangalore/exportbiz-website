@@ -1,3 +1,4 @@
+import "./prerenderEnv";
 import { renderToString } from "react-dom/server";
 import { parse } from "node-html-parser";
 import { createMemoryRouter, RouterProvider } from "react-router-dom";
