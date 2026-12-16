@@ -80,7 +80,7 @@ export const COMPANY_INFO = {
   socialLinks: {
     facebook: "https://www.facebook.com/profile.php?id=61596657025110",
     instagram: "https://www.instagram.com/exportbiz_documentations/",
-    linkedin: "https://www.linkedin.com/in/export-biz-28637144b/",
+    linkedin: "https://www.linkedin.com/company/export-biz/",
   },
   socialProfiles: [
     { key: "facebook", label: "Facebook", title: "Follow Export Biz on Facebook" },
